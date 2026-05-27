@@ -79,7 +79,9 @@ prediction = model.predict(input_data)
 # Display Prediction
 st.subheader("💰 Predicted Fare")
 
-st.success(f"Estimated Fare Amount: ${prediction[0]:.2f}")
+zar_prediction = prediction[0] * 18.5
+
+st.success(f"Estimated Fare Amount: R{zar_prediction:.2f}")
 
 # Model Score
 score = model.score(X_test, y_test)
